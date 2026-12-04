@@ -51,7 +51,7 @@
       "category": "contact",
       "id": "t7ct01",
       "desing": {
-        "color": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -497,7 +497,7 @@
       "name": "Değer Not Kâğıdı — noktalı panoya iliştirilmiş notlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -680,7 +680,7 @@
       "local": "body",
       "desing": {
         "img": "lojistik-2-forklift.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Yeşil Yol Lojistik",
@@ -1229,6 +1229,30 @@
           "tr": "Randevu talebi\nTarih: {date}\nSaat: {time}\nHizmet: {service}\nAd: {name}\nTelefon: {phone}\nNot: {note}",
           "en": "Booking request\nDate: {date}\nTime: {time}\nService: {service}\nName: {name}\nPhone: {phone}\nNote: {note}",
           "ar": "طلب حجز\nالتاريخ: {date}\nالوقت: {time}\nالخدمة: {service}\nالاسم: {name}\nالهاتف: {phone}\nملاحظة: {note}"
+        },
+        "mode": "randevu",
+        "demo": true,
+        "badge": {
+          "tr": "Teklif",
+          "en": "Quote",
+          "ar": "عرض سعر"
+        },
+        "location": {
+          "tr": "Organize Sanayi Bölgesi 3. Cd. No: 14, Şehitkamil, Gaziantep (kurgusal adres)",
+          "en": "14 3rd Street, Organised Industrial Zone, Sehitkamil, Gaziantep (fictional address)",
+          "ar": "المنطقة الصناعية المنظمة، الشارع الثالث رقم 14، شهيد كامل، غازي عنتاب (عنوان افتراضي)"
+        },
+        "closed": [
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "kvkk": {
+          "text": {
+            "tr": "Kişisel verilerimin bu talebin oluşturulması amacıyla işlenmesine ilişkin aydınlatma metnini okudum, anladım.",
+            "en": "I have read and understood the privacy notice on how my personal data is processed to create this request.",
+            "ar": "لقد قرأت إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية لإنشاء هذا الطلب وفهمته."
+          },
+          "href": "kisiselveriler"
         }
       },
       "id": "j76oxl",
@@ -1245,8 +1269,8 @@
     {
       "name": "Sayfa Sekme — yatay sekme şeridi ve yükseltilmiş içerik kartı",
       "desing": {
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "stil": "kenar-cizgili",
         "height": "200",
         "opacity": "0.5",
@@ -1464,7 +1488,8 @@
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
-        "logoH": "44px"
+        "logoH": "44px",
+        "logoimg": ""
       },
       "data": [],
       "id": "iora00",
